@@ -1,0 +1,16 @@
+shipment_id,route_code,origin_city,destination_city,ship_date,delay_minutes,status,carrier
+SHP-1001,RTE-MW-CHI,Minneapolis,Chicago,2026-03-02,45,delayed,FastFreight
+SHP-1002,RTE-MW-CHI,Minneapolis,Chicago,2026-03-05,120,delayed,FastFreight
+SHP-1003,RTE-SEA-DEN,Seattle,Denver,2026-03-06,0,on_time,BlueHaul
+SHP-1004,RTE-ATL-MIA,Atlanta,Miami,2026-03-08,15,on_time,BlueHaul
+SHP-1005,RTE-DAL-PHX,Dallas,Phoenix,2026-03-10,200,delayed,FastFreight
+SHP-1006,RTE-MW-CHI,Minneapolis,Chicago,2026-03-12,30,delayed,FastFreight
+SHP-1007,RTE-SEA-DEN,Seattle,Denver,2026-03-14,10,on_time,BlueHaul
+SHP-1008,RTE-ATL-MIA,Atlanta,Miami,2026-03-18,90,delayed,FastFreight
+SHP-1009,RTE-DAL-PHX,Dallas,Phoenix,2026-03-20,0,on_time,BlueHaul
+SHP-1010,RTE-MW-CHI,Minneapolis,Chicago,2026-03-22,180,delayed,FastFreight
+SHP-1011,RTE-SEA-DEN,Seattle,Denver,2026-03-25,5,on_time,BlueHaul
+SHP-1012,RTE-ATL-MIA,Atlanta,Miami,2026-03-28,60,delayed,BlueHaul
+SHP-1013,RTE-DAL-PHX,Dallas,Phoenix,2026-04-01,240,delayed,FastFreight
+SHP-1014,RTE-MW-CHI,Minneapolis,Chicago,2026-04-03,20,delayed,FastFreight
+SHP-1015,RTE-SEA-DEN,Seattle,Denver,2026-04-05,0,on_time,FastFreight
